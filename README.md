@@ -1,16 +1,77 @@
-# flower_tracking_app
+# 🌸 Flower Tracking App
 
-A new Flutter project.
+A modern Flutter application for real-time flower delivery tracking, built with clean architecture, state management (BLoC), dependency injection, and advanced mapping features.
 
-## Getting Started
+## 🚀 Overview
+Flower Tracking App is a driver-side tracking system designed for flower delivery businesses.  
+It enables drivers to:
+- Track delivery routes
+- View real-time navigation
+- Update order statuses
+- Sync with backend & Firebase
+- Handle permissions, mapping, and GPS smoothly
 
-This project is a starting point for a Flutter application.
+This project uses a scalable structure with clean architecture and modular design.
 
-A few resources to get you started if this is your first Flutter project:
+---
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## ✨ Features
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+### 🔐 Authentication & Initialization
+- Firebase initialization
+- Secure token storage
+- OTP & device info tracking
+- Native splash screen
+
+### 📍 Maps & Delivery Tracking
+- Real-time location updates  
+- Route drawing using polylines  
+- Map rendering with `flutter_map`  
+- Driver GPS permission handling  
+- Location stream tracking  
+
+### 🛰 Networking & API
+- Dio + Retrofit for API calls  
+- Auto client generation  
+- Structured API models  
+- Logging (Talker)  
+- JSON serialization  
+
+### 🎛 Architecture & State Management
+- BLoC + Provider  
+- GetIt + Injectable for DI  
+- Clean project structure  
+- Modular feature organization  
+
+### 💾 Caching & Storage
+- Secure storage  
+- Cached images  
+- File management  
+
+### 🎨 UI / UX
+- Lottie animations  
+- Auto-size text  
+- SVG icons  
+- Custom dropdowns  
+- Snackbar notifications  
+
+---
+
+## 🛠 Tech Stack
+- **Flutter**
+- **Dio + Retrofit**
+- **BLoC**
+- **GetIt + Injectable**
+- **Firebase Core + Firestore**
+- **Flutter Map**
+- **Polyline Points**
+- **Secure Storage**
+- **Google Fonts**
+
+---
+
+## 📦 Installation
+
+### 1️⃣ Clone the repo
+```bash
+git clone https://github.com/Ahm3dmohamed/flower_tracking_app.git
